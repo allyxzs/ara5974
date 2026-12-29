@@ -1,0 +1,33 @@
+{
+ "n": 5974,
+ "name": "Coffee, Sugarcane & Cash Crops Curator",
+ "function": "Drying yard and storage planner",
+ "palette": "#70d6ff",
+ "layout": "rows",
+ "port": 59740,
+ "defaults": [
+  58.0,
+  14.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  43.5,
+  4.35,
+  34.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (cash crop tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V40 M60 58 q-24-2-30-24 q22 0 30 24 M60 48 q22-4 28-24 q-20 2-28 24\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"82\" r=\"7\" fill=\"#70d6ff\"/><circle cx=\"76\" cy=\"82\" r=\"7\" fill=\"#70d6ff\"/><path d=\"M28 104 h64\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
