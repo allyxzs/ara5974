@@ -1,0 +1,10 @@
+name: ara5974
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coffee, Sugarcane & Cash Crops Curator — Drying yard and storage planner (ARA 5974, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5974:
+    main: src/main.cr
